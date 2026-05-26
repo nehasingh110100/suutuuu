@@ -758,18 +758,10 @@
     <script>
 
         function playVideo() {
-
-            let video = document.getElementById("myVideo");
-
-            video.style.filter = "blur(0px)";
-            video.play();
-
-            if (video.requestFullscreen) {
-                video.requestFullscreen();
-            }
-            else if (video.webkitEnterFullscreen) {
-                video.webkitEnterFullscreen(); // mobile support
-            }
+            window.open(
+                "https://drive.google.com/file/d/10uSxqECFQ4eG3Ubc2JtqOv_fv5bRnDgg/view?usp=drive_link",
+                "_blank"
+            );
         }
         function showMessage() {
 
